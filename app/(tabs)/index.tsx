@@ -1,5 +1,6 @@
 import { StyleSheet, Text, TouchableOpacity } from "react-native";
 
+import AnimatedDrawerScreen from "@/components/AnimatedDrawerScreen";
 import { DrawerActions } from "@react-navigation/native";
 import { useNavigation } from "expo-router";
 
@@ -73,12 +74,14 @@ export default function HomeScreen() {
     //     </ThemedText>
     //   </ThemedView>
     // </ParallaxScrollView>
-    <TouchableOpacity
-      style={{ flex: 1, justifyContent: "center", alignItems: "center" }}
-      onPress={() => navigation.dispatch(DrawerActions.openDrawer())}
-    >
-      <Text style={{ color: "white" }}>Open Drawer</Text>
-    </TouchableOpacity>
+    <AnimatedDrawerScreen>
+      <TouchableOpacity
+        style={{ flex: 1, justifyContent: "center", alignItems: "center" }}
+        onPress={() => navigation.dispatch(DrawerActions.openDrawer())}
+      >
+        <Text style={{ color: "white" }}>Open Drawer</Text>
+      </TouchableOpacity>
+    </AnimatedDrawerScreen>
   );
 }
 
