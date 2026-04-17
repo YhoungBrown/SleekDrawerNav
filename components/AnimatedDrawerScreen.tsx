@@ -36,8 +36,8 @@ export default function AnimatedDrawerScreen({ children }: Props) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F4F4F4", // similar to your COLOUR_LIGHT_GREY
-    elevation: 10,
+    backgroundColor: "#F4F4F4",
+    elevation: 20,
     overflow: "hidden",
   },
 });

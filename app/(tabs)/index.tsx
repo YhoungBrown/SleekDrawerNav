@@ -79,7 +79,7 @@ export default function HomeScreen() {
         style={{ flex: 1, justifyContent: "center", alignItems: "center" }}
         onPress={() => navigation.dispatch(DrawerActions.openDrawer())}
       >
-        <Text style={{ color: "white" }}>Open Drawer</Text>
+        <Text style={{ color: "black" }}>Open Drawer</Text>
       </TouchableOpacity>
     </AnimatedDrawerScreen>
   );
